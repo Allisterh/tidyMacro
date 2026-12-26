@@ -959,7 +959,7 @@
     "href": "index.html#downloads",
     "title": "tidyMacro",
     "section": "Downloads",
-    "text": "Downloads\nBy 6 December 2026, tidyMacro has been downloaded 650 times: 268 times from CRAN (R) and 382 times from PyPI (Python).\n\n\n\n\n\n\n\n\nFigure 1: Cumulative downloads of tidyMacro. CRAN: downloads from the Posit (RStudio) CRAN mirror, from cranlogs. PyPI: downloads without mirrors, from pypistats.",
+    "text": "Downloads\nBy 25 December 2026, tidyMacro has been downloaded 1,142 times: 593 times from CRAN (R) and 549 times from PyPI (Python).\n\n\n\n\n\n\n\n\nFigure 1: Cumulative downloads of tidyMacro. CRAN: downloads from the Posit (RStudio) CRAN mirror, from cranlogs. PyPI: downloads without mirrors, from pypistats.",
     "crumbs": [
       "Home",
       "Main"
